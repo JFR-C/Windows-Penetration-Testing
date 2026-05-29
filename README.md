@@ -398,8 +398,12 @@ For instance, in Red teaming, avoid at all costs using "noisy & easy to detect" 
 2. Common antivirus bypass techniques - With local admin privileges
 -------------------------------------------------------------------
 ➤ All the AV bypass techniques listed in the previous section
-➤ Kill the anti-malware (AV) protected processes using "Bring Your Own Vulnerable Driver" (BYOVD) techniques
-➤ Install VirtualBox or VMware Workstation on a compromised Windows laptop/workstation and run hacking tools and scripts inside a VM to avoid detection
+➤ Disable or terminate protected antivirus processes using "Bring Your Own Vulnerable Driver" (BYOVD) techniques and tools like 'Blackout' 
+➤ Delete Windows services associated with an AV solution by abusing legitimate anti-rootkit or malware-removal tools, such as Kaspersky TDSSKiller
+➤ Install an hypervisor software (like VirtualBox, VMware Workstation, Hyper-V) on a compromised Windows workstation/laptop
+  and then run hacking tools and scripts inside a VM to reduce the likelihood of AV detection
+➤ Install a containerization software (like Podman, Docker desktop) on a compromised Windows workstation/laptop
+  and then run hacking tools and scripts inside a container to reduce the likelihood of AV detection
 ➤ If the AV configuration panel is not password protected on a Windows computer, very often you can use local admin rights to:
   - Disable or downgrade the AV protection
   - Set new AV exclusions for your hacking tools, etc.
@@ -436,12 +440,16 @@ For instance, in Red teaming, avoid at all costs using "noisy & easy to detect" 
 4. Common Endpoint Detection & Response (EDR) bypass techniques - With local admin privileges
 ---------------------------------------------------------------------------------------------
 ➤ All the EDR bypass techniques listed in the previous section
-➤ Kill the anti-malware (EDR) protected processes using "Bring Your Own Vulnerable Driver" (BYOVD) techniques
-➤ Disable or uninstall the EDR agent if it is not protected by a password
-➤ Add a rule in the local Windows firewall that will prevent the EDR agent to send alerts to the EDR appliance/server
-➤ Add a wrong IP address for the EDR appliance/server in the '/etc/hosts' file to prevent the EDR agent to send alerts to the EDR appliance/server
-➤ Install VirtualBox or VMware Workstation on a compromised Windows laptop/workstation and run hacking tools and scripts inside a VM to avoid detection
+➤ Disable or terminate protected EDR processes using "Bring Your Own Vulnerable Driver" (BYOVD) techniques and tools like 'Blackout' 
+➤ Add a rule in the local Windows firewall that will prevent the EDR agent to communicate and send alerts to the EDR admin console/server
+➤ Add a wrong IP address for the EDR appliance/server in the '/etc/hosts' file to prevent the EDR agent to communicate and send alerts to the EDR admin console/server
 ➤ Modify the registry keys or rename the EDR executable files on a compromised Windows machine and then restart it to disable the EDR software
+➤ Delete Windows services associated with an EDR solution by abusing legitimate anti-rootkit or malware-removal tools, such as Kaspersky TDSSKiller
+➤ Disable or uninstall the EDR agent if it is not protected by a password and anti-tampering protections are disabled
+➤ Install an hypervisor software (like VirtualBox, VMware Workstation, Hyper-V) on a compromised Windows workstation/laptop
+  and then run hacking tools and scripts inside a VM to reduce the likelihood of EDR detection
+➤ Install a containerization software (like Podman, Docker desktop) on a compromised Windows workstation/laptop
+  and then run hacking tools and scripts inside a container to reduce the likelihood of EDR detection
 ➤ ...
 ```
 ```
