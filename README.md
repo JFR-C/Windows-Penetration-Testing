@@ -100,9 +100,9 @@ Technical notes, AD pentest methodology, list of tools, scripts and Windows comm
 ➤ Enumerate PXE boot media potentially provided from an SCCM server and then try to retrieve Windows credentials via PXE boot media (tools: pxethiefy, PXEthief)
 ➤ Unpatched/obsolete systems prone to an unauthenticated Remote Code Execution (RCE) vulnerability with a public exploit available
    Examples:
-   - Windows: WSUS RCE (CVE-2025-59287), MS17-010 (EternalBlue), CVE-2020-1472 (Zerologon, risky to run in a production environment), old MS08-067, ...
+   - Windows: On-premises SharePoint RCE (CVE-2026-50522), WSUS RCE (CVE-2025-59287), MS17-010 (EternalBlue), CVE-2020-1472 (Zerologon, risky to run in a production environment), old MS08-067, ...
    - Web servers: WebLogic RCE (CVE-2023-21839, CVE-2022-21371, CVE-2020-14882, CVE-2019-2725), Apache Struts RCE (CVE-2017-9805), JBoss RCE (CVE-2017-12149), Java RMI RCE, ...
-   - CMS: Telerik (CVE 2019-18935, CVE-2017-9248), Kentico (CVE-2019-10068), Drupal (DrupalGeddon2/CVE-2018-7600), DotNetNuke (CVE-2017-9822), ...
+   - CMS: Wordpress (Wp2shell/CVE-2026-6030) , Telerik (CVE 2019-18935, CVE-2017-9248), Kentico (CVE-2019-10068), Drupal (DrupalGeddon2/CVE-2018-7600), DotNetNuke (CVE-2017-9822), ...
    - Citrix (ADC & Gateway): Citrix Bleed2 (CVE-2025-6543), Citrix Bleed (CVE-2023-4966), CVE-2023-3519, CVE-2020-8193, CVE-2019-19781
    - Atlassian software: Jira (CVE-2019-11581), Confluence (CVE-2022-26134)
    - Applications using the Java library Log4j: CVE-2021-44228 (Log4shell)
@@ -127,7 +127,8 @@ Technical notes, AD pentest methodology, list of tools, scripts and Windows comm
 ➤ Unpatched/obsolete systems prone to an authenticated Remote Code Execution vulnerability with a public exploit available 
    Examples:
    - Windows:
-     - CVE-2025-33073 (NTLM reflection SMB flaw)
+     - Certighost (CVE-2026-54121)
+     - NTLM reflection SMB flaw (CVE-2025-33073)
      - Certifried vulnerability (CVE-2022-26923)
      - noPAC / SamAccountName impersonation vulnerability (CVE-2021-42278/CVE-2021-42287)
      - PrintNightmare vulnerability (CVE-2021-1675 & CVE-2021-34527)
