@@ -161,7 +161,7 @@ Technical notes, AD pentest methodology, list of tools, scripts and Windows comm
    - bring your own vulnerable driver
   
 ➤ Exploiting an unpatched local Windows vulnerability 
-  (e.g. KrbrelayUp, PrintNightmare, SeriousSam/HiveNightmare, Windows Installer LPE, Juicy/Rotten/Hot Potato exploits,...)
+  (e.g. RedSun LPE, BlueHammer LPE, KrbrelayUp, PrintNightmare, SeriousSam/HiveNightmare, Windows Installer LPE, Juicy/Rotten/Hot Potato exploits,...)
 
 ➤ Exploiting an unpatched vulnerability affecting a third party software running with high privileges
 ```
