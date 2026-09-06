@@ -536,6 +536,7 @@ For instance, in Red teaming, avoid at all costs using "noisy & easy to detect" 
 | Network Lateral Movement, Pivoting | Rpivot  | </br> https://github.com/klsecservices/rpivot | Socks4 reverse proxy for penetration testing |
 | Network Lateral Movement, Pivoting | Ligolo  | </br> https://github.com/sysdream/ligolo | Reverse Tunneling made easy for pentesters, by pentesters |
 | Network Lateral Movement, Pivoting | Ligolo-ng  | </br> https://github.com/nicocha30/ligolo-ng | A simple, lightweight and fast tool that allows to establish tunnels from a reverse TCP/TLS connection using a tun interface |
+| Recon, Gaining Access, Post-Exploitation | Darkmoon | </br> https://github.com/ASCIT31/Dark-Moon | Open source autonomous penetration testing platform where 50 specialist agents over MCP drive offensive tools across Active Directory, web, API, Kubernetes and cloud with reproducible proof of exploitation |
 | NAC bypass | Fenrir  | </br> https://github.com/Orange-Cyberdefense/fenrir-ocd | Tool/script designed to bypass wired network 802.1x protection (NAC) |
 
 ----------------
